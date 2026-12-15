@@ -3,6 +3,16 @@
 Newest entries go on top.
 
 ---
+## Session log — 2026-12-15 — Recursive Self-Improvement paper on research and home pages
+
+- `research.html`: completed the author's partial RSI entry (it had a copy of the Weak-Link Asymmetry entry under the new title). The title now links to the local `files/papers/JonesHermleJonesKorinekTonettiMcCrory_RecursiveSelfImprovement.pdf`, which is byte-identical to the Anthropic Institute Working Paper 2026-04 PDF; the date is December 2026; the six authors follow the bibtex order (Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory), with author-supplied homepage links for B. Jones, Korinek, and McCrory and no link for Hermle; the abstract is verbatim from the paper (checked against the PDF text). Added a Slides link to `..._RecursiveSelfImprovement_Slides.pdf` in the standard `paper-links` block.
+- Decided to drop the "The Anthropic Institute Working Paper 2026-04" line after trying it; if a series line is used for a future paper, set it in roman like an NBER number, not italic like a journal.
+- `index.html`: added a "Dec 2026" Research Updates item for the paper directly below the Weak-Link Asymmetry item (author's placement), with short names "w/ Chad Jones & Johannes Hermle & Ben Jones & Anton Korinek & Peter McCrory". This places a Dec 2026 item below two Nov 2026 items.
+- Left uncommitted: `files/pictures/RSI.webp` and three old headshot files that predate this session.
+
+**Where to start next:** Add a homepage link for Johannes Hermle if one is wanted, and decide whether `RSI.webp` belongs on the site.
+
+---
 ## Session log — 2026-11-14 (cont. 1) — Full month names for dormant working papers
 
 - `research.html`: spelled out the abbreviated dates in the Dormant Working Papers section ("Dec 2014" → "December 2014", "Sep 2014" → "September 2014", "Dec 2019" → "December 2019"), so every `paper-date` on the page now uses the full month name.
