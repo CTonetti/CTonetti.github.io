@@ -35,7 +35,7 @@ a:hover {
     color: var(--accent-color);
 }
 
-/* Upgraded Heading Font */
+/* Heading font */
 h1, h2, h3, h4 {
     margin: 0 0 10px 0;
     font-family: 'Lora', Georgia, serif;
@@ -295,7 +295,7 @@ footer {
 
 /* Makes the paper titles slightly larger than the author and journal text */
 .post h4 strong {
-    font-size: 1.1em; /* Adjusted slightly for the new font */
+    font-size: 1.1em;
     font-family: 'Lora', Georgia, serif;
     display: inline-block; /* Ensures the larger text doesn't mess with the line-height below it */
     margin-bottom: 3px; /* Adds a tiny bit of breathing room between the title and the authors */
@@ -304,7 +304,7 @@ footer {
 /* Removes the circular bullet points from the lists but keeps a slight indent */
 .post ul {
     list-style-type: none;
-    padding-left: 20px; /* Changed from 0 to 20px to create the indent */
+    padding-left: 20px; /* Indent list items 20px */
 }
 
 /* Creates a dynamic grid for the updates list */
@@ -331,7 +331,7 @@ footer {
 	}
 
 /* Styling for the specific Miscellany profile area */
-/* This rule now lives OUTSIDE the media queries so it works on all screens */
+/* Applies on all screen sizes */
 aside.profile {
     background: transparent !important;
     padding: 0 !important;
@@ -351,7 +351,7 @@ aside.profile img {
 }
 */
 
-/* Now, keep the width-specific stuff inside the desktop media query */
+/* Miscellany profile: fixed width on desktop */
 @media (min-width: 768px) {
     aside.profile {
         flex: 0 0 350px;
@@ -359,7 +359,7 @@ aside.profile img {
     }
 }
 
-/* And keep the centering stuff inside the mobile media query */
+/* Miscellany profile: centered on mobile */
 @media (max-width: 767px) {
     aside.profile {
         order: -1; 
@@ -488,7 +488,7 @@ h4.paper-header + div {
 
 .paper-metadata a {
     color: var(--text-color) !important;
-    text-decoration: none; /* Keeps the clean, non-underlined look you prefer for metadata */
+    text-decoration: none; /* No underline on metadata links */
 }
 
 .paper-metadata a:hover {
@@ -516,7 +516,7 @@ h4.paper-header + div {
 
 }
 
-/* 4. Keep your first-child alignment fix */
+/* 4. No left padding on the first link pill */
 .paper-links code:first-child {
     padding-left: 0 !important;
     margin-left: 0 !important;

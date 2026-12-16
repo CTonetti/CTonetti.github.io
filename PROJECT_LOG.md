@@ -3,6 +3,16 @@
 Newest entries go on top.
 
 ---
+## Session log — 2026-12-16 — RSI video link and neutral CSS comments
+
+- `research.html`: added a `[ Video ]` link to the RSI entry, after `[ Slides ]` in the same `paper-links` block, pointing to Chad's 10-minute explainer at https://www.youtube.com/watch?v=3Lq-6pyga6U. This is the first video link on the site.
+- Searched all tracked text files (HTML, CSS, README, CNAME, this log) and the commit history for mentions of Claude, Anthropic, or AI authorship; none found. The only matches are research content (titles, abstracts).
+- `style.css`: rewrote eight comments that read like edit notes addressed to the author ("you prefer", "Keep your … fix", "Changed from 0 to 20px", "now lives OUTSIDE the media queries", etc.) as neutral descriptions of the code; deleted one redundant inline comment. No CSS rules changed.
+- Noted that this log is publicly served by GitHub Pages at christophertonetti.com/PROJECT_LOG.md; left in place.
+
+**Where to start next:** Decide whether `PROJECT_LOG.md` should stay in the public repository, and whether `RSI.webp` belongs on the site.
+
+---
 ## Session log — 2026-12-15 — Recursive Self-Improvement paper on research and home pages
 
 - `research.html`: completed the author's partial RSI entry (it had a copy of the Weak-Link Asymmetry entry under the new title). The title now links to the local `files/papers/JonesHermleJonesKorinekTonettiMcCrory_RecursiveSelfImprovement.pdf`, which is byte-identical to the Anthropic Institute Working Paper 2026-04 PDF; the date is December 2026; the six authors follow the bibtex order (Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory), with author-supplied homepage links for B. Jones, Korinek, and McCrory and no link for Hermle; the abstract is verbatim from the paper (checked against the PDF text). Added a Slides link to `..._RecursiveSelfImprovement_Slides.pdf` in the standard `paper-links` block.
